@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 
 molecules = {}
 
-with open("Homework1 v.2/molecules.csv", encoding="utf-8-sig") as file:
+with open("Homework1/molecules.csv", encoding="utf-8-sig") as file:
     reader = csv.DictReader(file)
 
     for row in reader:
