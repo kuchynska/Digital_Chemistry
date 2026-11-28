@@ -2,6 +2,7 @@ import os
 import numpy as np
 import csv
 
+# Ordner eingegeben C:\Users\Asus\Documents\Digital_Chemistry\Aufgabe1\data\outputs
 folder = input("Ordner eingeben: ")
 
 radii = {

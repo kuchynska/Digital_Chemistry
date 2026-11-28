@@ -3,6 +3,7 @@ import os
 import re
 
 ordner = input("Ordner: ")
+xyz_ordner = os.path.join(os.path.dirname(__file__), "xyz-files")
 
 muster = re.compile(r"\s*\d+\s+([A-Za-z]+)\s+(-?[0-9.]+)\s+(-?[0-9.]+)\s+(-?[0-9.]+)")
 
@@ -43,7 +44,7 @@ for name in sorted(os.listdir(ordner)):
         if letzte_geometrie:
 
             xyz_name = name.replace(".out", ".xyz")
-            xyz_pfad = os.path.join(ordner, xyz_name)
+            xyz_pfad = os.path.join(xyz_ordner, xyz_name)
 
             with open(xyz_pfad, "w") as datei:
                 datei.write(str(len(letzte_geometrie)) + "\n")
